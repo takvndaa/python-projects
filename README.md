@@ -65,9 +65,6 @@ Deadline to return vook always 2 weeks ahead
 if book late fine added to account that must be paid before you can borrow again
 
 
-## Banking
-Banking management system
-Allows users to create accounts.
-Accounts have a user, balance
-Users can withdraw, deposit, close account
+
+
 
